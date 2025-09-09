@@ -1,0 +1,11 @@
+# Project 5: Multiple EC2 Instances (App + DB)
+
+# Connect to App EC2
+ssh -i Access.pem ec2-user@52.66.8.203
+
+# From App EC2, connect to DB EC2 (private IP)
+ssh -i Access.pem ec2-user@10.0.0.244
+
+# Verify DB/App connectivity
+ping 10.0.0.244
+
